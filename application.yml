@@ -1,0 +1,15 @@
+genera:
+  kafka-topic: transactions
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9082
+    consumer:
+      groupId: midas-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringSerializer
+      value-deserializer: org.apache.kafka.common.serialization.StringSerializer
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+
